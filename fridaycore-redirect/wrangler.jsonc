@@ -1,0 +1,15 @@
+{
+  // Sends the old domains to israelcodes.com. Deploy with: npm run deploy:redirects
+  // It does NOT touch downloads.fridaycore.win or your fridaycore.win email.
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "fridaycore-redirect",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-13",
+  "routes": [
+    { "pattern": "fridaycore.win",        "custom_domain": true },
+    { "pattern": "www.fridaycore.win",    "custom_domain": true },
+    { "pattern": "dev.fridaycore.win",    "custom_domain": true },
+    { "pattern": "israel.fridaycore.win", "custom_domain": true },
+    { "pattern": "www.israelcodes.com",   "custom_domain": true }
+  ]
+}

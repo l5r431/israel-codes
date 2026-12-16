@@ -1,0 +1,17 @@
+{
+  // israelcodes.com: static site served by Cloudflare Workers Static Assets
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "israelcodes",
+  "compatibility_date": "2026-12-13",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./public",
+    // /about instead of /about.html, and /projects instead of /projects/index.html
+    "html_handling": "drop-trailing-slash",
+    // unknown URLs show public/404.html with a real 404 status
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "israelcodes.com", "custom_domain": true }
+  ]
+}

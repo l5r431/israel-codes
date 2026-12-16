@@ -1,0 +1,24 @@
+{
+  "name": "Israel Codes | Tumwebaze Israel",
+  "short_name": "Israel Codes",
+  "description": "Tumwebaze Israel is a software developer in Kampala, Uganda. He builds landing pages, business websites and React apps with HTML, CSS, JavaScript and Tailwind, and created Friday, a free offline voice assistant for Windows.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f0e0c",
+  "theme_color": "#0f0e0c",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/images/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

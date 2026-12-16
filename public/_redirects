@@ -1,0 +1,12 @@
+# Old URLs from the two previous sites -> new pages (permanent)
+/about-me.html        /about              301
+/about-me             /about              301
+/blog.html            /blog               301
+/download.html        /friday             301
+/download             /friday             301
+/How-to-use.html      /friday/guide       301
+/how-to-use.html      /friday/guide       301
+/how-to-use           /friday/guide       301
+/privacy.html         /friday/guide#privacy  301
+/privacy              /friday/guide#privacy  301
+/friday-sitemap.xml   /sitemap.xml        301

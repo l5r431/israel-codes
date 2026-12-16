@@ -1,0 +1,333 @@
+{
+  "_readme": "ONE entry per project. Add an entry, run npm run build, and /projects/<slug> exists, the card shows on /about and /projects, and it is added to sitemap.xml. Fields marked optional can be left out.",
+  "projects": [
+    {
+      "slug": "friday",
+      "title": "Friday Voice Assistant",
+      "category": "Desktop app",
+      "type": "software",
+      "tagline": "A free, offline, JARVIS-style voice assistant that controls a Windows PC by voice.",
+      "summary": "Friday is a fully customised Windows voice assistant with over 100 capabilities to help you in day-to-day life.",
+      "cover": "/images/projects/gui.png",
+      "coverAlt": "Friday's dashboard and settings window",
+      "tags": [
+        "Python",
+        "PySide6",
+        "Tkinter"
+      ],
+      "year": "2026",
+      "role": "Design, development and packaging",
+      "status": "Live, for Windows 10 and 11",
+      "description": [
+        "Friday is a voice-driven assistant for Windows. Say a wake word, then open apps, control windows and media, check your messages or ask for the news, all by voice.",
+        "It runs locally by default. Speech recognition uses Moonshine and Whisper, replies are spoken with Piper, and nothing leaves the PC unless you connect an online service yourself.",
+        "Every command phrase can be changed in the settings window, and an installer, an updater and optional offline packs take care of setup."
+      ],
+      "features": [
+        "Open and close apps, tile windows and control media by voice",
+        "Chain commands in one sentence, like “open Chrome and play music”",
+        "Check unread email, Discord, Telegram and WhatsApp",
+        "Narrated news and a daily morning briefing",
+        "Every command is editable in a settings window",
+        "Free to use, with an offline install option"
+      ],
+      "links": [
+        {
+          "label": "Download Friday",
+          "url": "/friday",
+          "primary": true
+        },
+        {
+          "label": "User guide and privacy",
+          "url": "/friday/guide"
+        },
+        {
+          "label": "Releases on GitHub",
+          "url": "https://github.com/l5r431/Friday/releases"
+        }
+      ],
+      "gallery": [],
+      "updated": "2026-12-13",
+      "downloadKey": "installer"
+    },
+    {
+      "slug": "friday-converter",
+      "title": "Friday Converter",
+      "category": "Desktop app",
+      "type": "software",
+      "downloadKey": "converter",
+      "tagline": "A standalone app that converts documents, images, audio and video, and splits, joins and compresses files.",
+      "summary": "A standalone converter for documents, images, audio and video, with trimming, joining and ZIP and 7z support.",
+      "cover": "/images/projects/converter.png",
+      "coverAlt": "Illustration for Friday Converter: documents, images, audio and video being converted between formats",
+      "tags": [
+        "Desktop app",
+        "Windows"
+      ],
+      "year": "2026",
+      "role": "Design and development",
+      "status": "Available on the Friday page",
+      "description": [
+        "Friday Converter is a separate app for changing files from one format to another. It handles documents, images, audio and video, and can turn a PDF into images.",
+        "It also cuts and joins. Songs and videos can be trimmed or split, with a waveform view where you drag a line, press play to hear that spot, and split exactly there. Files can be joined, a sound track can be merged into a video, and ZIP and 7z archives can be compressed or extracted.",
+        "It opens quickly on its own, and in File Explorer the right-click menu hands files to it with Convert with Friday. It started as part of Friday, where it also opens by voice, and works standalone too."
+      ],
+      "features": [
+        "Convert documents, images, audio and video",
+        "Turn a PDF into images",
+        "Trim and split songs and videos, with a waveform view",
+        "Join files and merge sound into a video",
+        "Compress and extract ZIP and 7z archives",
+        "Right-click Convert with Friday in File Explorer"
+      ],
+      "links": [
+        {
+          "label": "Download Friday Converter",
+          "url": "/friday#converter",
+          "primary": true
+        },
+        {
+          "label": "About Friday",
+          "url": "/friday"
+        }
+      ],
+      "gallery": [],
+      "updated": "2026-12-13"
+    },
+    {
+      "slug": "friday-website",
+      "title": "Friday Website",
+      "category": "Website",
+      "type": "creative",
+      "tagline": "The home of Friday: download, user guide and privacy policy in one place.",
+      "summary": "The Friday website is built with plain HTML, CSS and JavaScript, with responsive layouts, animation and search optimisation.",
+      "cover": "/images/projects/fridaycore.png",
+      "coverAlt": "The original Friday landing page with an animated particle network",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "year": "2026",
+      "role": "Design and development",
+      "status": "Live on this site",
+      "description": [
+        "The Friday website explains what the assistant does and gets people from the first visit to a working install. It started as its own site and now lives on this one as the Friday download page and the Friday guide and privacy page.",
+        "It is written in plain HTML, CSS and JavaScript with no framework. The layouts are responsive, the pages are animated, and each one carries its own search and social-sharing metadata."
+      ],
+      "features": [
+        "Responsive on phones, tablets and desktops",
+        "Animated sections and an interactive hero",
+        "Search and social-sharing metadata on every page"
+      ],
+      "links": [
+        {
+          "label": "Open the Friday page",
+          "url": "/friday",
+          "primary": true
+        },
+        {
+          "label": "Open the guide",
+          "url": "/friday/guide"
+        }
+      ],
+      "gallery": [],
+      "updated": "2026-12-13"
+    },
+    {
+      "slug": "st-francis-high-school",
+      "title": "St. Francis High School Website",
+      "category": "Website",
+      "type": "creative",
+      "tagline": "A multi-page school website with premium animation and a clear route to booking a visit.",
+      "summary": "The St. Francis website is filled with premium animations, interactivity and optimisation.",
+      "cover": "/images/projects/fracon.png",
+      "coverAlt": "The St. Francis High School home page with its welcome headline",
+      "tags": [
+        "JS",
+        "HTML",
+        "CSS",
+        "Python"
+      ],
+      "year": "2026",
+      "role": "Design and development",
+      "status": "Live",
+      "description": [
+        "A website for St. Francis High School that presents the school to parents and students: who they are, how learning works, life at the school and how to apply.",
+        "It has drop-down navigation, a live greeting and clock on the home page, a Book a visit button, and animation that stays light enough for slow connections."
+      ],
+      "features": [
+        "Drop-down navigation for About, Learning, School Life and Admissions",
+        "A Book a visit call to action",
+        "Animated sections and interactive details",
+        "Optimised for fast loading on mobile"
+      ],
+      "links": [
+        {
+          "label": "Visit the live site",
+          "url": "https://l5r431.github.io/francis",
+          "primary": true
+        }
+      ],
+      "gallery": [],
+      "updated": "2026-12-13"
+    },
+    {
+      "slug": "abel-photography",
+      "title": "Photography Website",
+      "category": "Website",
+      "type": "creative",
+      "tagline": "A portfolio for a photographer, with a camera illustration that took the longest to get right.",
+      "summary": "The animated background camera took a lot of time to finish, but all in all it is a work of art.",
+      "cover": "/images/projects/photo.png",
+      "coverAlt": "The photography website home page with its camera illustration and Stories written in light headline",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "year": "2026",
+      "role": "Design and development",
+      "status": "Live",
+      "description": [
+        "A website for Abel, a photographer. It has four long pages: home, about, gallery and contact.",
+        "A kite and paper plane follow the scroll down each page, and the whole site switches between light and dark themes."
+      ],
+      "features": [
+        "Four pages: home, about, gallery and contact",
+        "A scroll trail with a kite and paper plane",
+        "Light and dark themes",
+        "Call and WhatsApp buttons for bookings"
+      ],
+      "links": [
+        {
+          "label": "Visit the live site",
+          "url": "https://l5r431.github.io/abel",
+          "primary": true
+        }
+      ],
+      "gallery": [],
+      "updated": "2026-12-13"
+    },
+    {
+      "slug": "friday-download-page",
+      "title": "Friday Download Page",
+      "category": "Web page",
+      "type": "creative",
+      "tagline": "A download page with an Iron Man armour drawn entirely in SVG.",
+      "summary": "This page took a long time to make because the SVGs are aligned precisely to form the Iron Man.",
+      "cover": "/images/projects/Download.png",
+      "coverAlt": "The Friday download page with its Iron Man armour sketch",
+      "tags": [
+        "HTML",
+        "CSS",
+        "SVG"
+      ],
+      "year": "2026",
+      "role": "Design and development",
+      "status": "Live on this site",
+      "description": [
+        "The download page tells visitors what Friday can do and which files to download. Online install needs one file, offline install needs all four.",
+        "It now matches the look of this portfolio: the same fonts, colours and light and dark themes. The artwork is a set of SVG shapes aligned by hand so that together they form an Iron Man armour sketch."
+      ],
+      "features": [
+        "Online and offline install explained side by side",
+        "A full list of what Friday can do, grouped by category",
+        "A section for the standalone Friday Converter",
+        "Light and dark themes, like the rest of the site",
+        "Hand-aligned SVG artwork"
+      ],
+      "links": [
+        {
+          "label": "Open the download page",
+          "url": "/friday",
+          "primary": true
+        }
+      ],
+      "gallery": [],
+      "updated": "2026-12-13"
+    },
+    {
+      "slug": "friday-guide-and-privacy",
+      "title": "Friday Guide and Privacy Page",
+      "category": "Web page",
+      "type": "creative",
+      "tagline": "A step-by-step user guide for controlling a PC with Friday, followed by a plain-language privacy policy.",
+      "summary": "A professional user guide showing how to use Friday to control a PC, with the privacy policy beneath it.",
+      "cover": "/images/projects/how.png",
+      "coverAlt": "The Friday user guide page",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "year": "2026",
+      "role": "Design and development",
+      "status": "Live on this site",
+      "description": [
+        "One page that takes a new user from download to speaking to Friday, then explains exactly what data Friday does and does not handle.",
+        "It includes a searchable-style command explorer, a sticky table of contents, troubleshooting and an FAQ."
+      ],
+      "features": [
+        "Five-step setup guide",
+        "A command explorer grouped like the settings window",
+        "Troubleshooting and FAQ",
+        "A full privacy policy on the same page"
+      ],
+      "links": [
+        {
+          "label": "Open the guide",
+          "url": "/friday/guide",
+          "primary": true
+        },
+        {
+          "label": "Jump to the privacy policy",
+          "url": "/friday/guide#privacy"
+        }
+      ],
+      "gallery": [
+        "/images/projects/privacy.png"
+      ],
+      "updated": "2026-12-13"
+    },
+    {
+      "slug": "about-me-page",
+      "title": "About Me Page",
+      "category": "Web page",
+      "type": "creative",
+      "tagline": "A developer profile that borrows the best of Twitter and Bluesky, in dark and light.",
+      "summary": "The portfolio profile combines the feel of Twitter and Bluesky in one page, in dark and light themes.",
+      "cover": "/images/projects/abt-d.png",
+      "coverAlt": "The About Me page in dark mode",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "year": "2026",
+      "role": "Design and development",
+      "status": "Live on this site",
+      "description": [
+        "The About Me page is the front door of this portfolio. It shows who I am, what I offer, what it costs and how to reach me.",
+        "It has a dark and a light theme, a profile header in the style of a social network, services and pricing in UGX, and a quote popup that lets people choose email, Telegram, WhatsApp or a call."
+      ],
+      "features": [
+        "Dark and light themes",
+        "Services and pricing in UGX",
+        "A quote popup with four ways to reach me",
+        "Floating call and WhatsApp buttons"
+      ],
+      "links": [
+        {
+          "label": "Open the About page",
+          "url": "/about",
+          "primary": true
+        }
+      ],
+      "gallery": [
+        "/images/projects/abt-w.png"
+      ],
+      "updated": "2026-12-13"
+    }
+  ]
+}

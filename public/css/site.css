@@ -1,0 +1,72 @@
+/* Shared across the whole site: social icons and small nav additions.
+   Loaded after each page's own stylesheet so it only adds, never replaces. */
+
+/* ---- round social icons (sidebar rail, Friday nav and footers) ---- */
+.soc-ic {
+    display: inline-grid; place-items: center; flex: none;
+    width: 30px; height: 30px; border-radius: 50%;
+    border: 1px solid var(--ic-line, rgba(128, 128, 128, 0.35));
+    color: var(--ic-fg, currentColor); background: transparent;
+    font-size: 0.82rem; line-height: 1; text-decoration: none;
+    transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+}
+.soc-ic:hover { color: var(--ic-hover, #e06535); border-color: currentColor; transform: translateY(-2px); }
+.soc-ic:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+/* left rail on About, Blog and Projects pages */
+.side-soc {
+    --ic-fg: var(--text-muted); --ic-hover: var(--accent); --ic-line: var(--card-border);
+    flex: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem;
+    padding: 0.2rem 0.7rem 0.9rem; margin: 0 0.5rem;
+}
+.side-soc .soc-ic { width: 27px; height: 27px; font-size: 0.74rem; }
+
+/* About-page footer: brand colour per network, tooltip stays as designed */
+.footer-link i { color: var(--brand, var(--text-main)); font-size: 1rem; }
+.footer-link:hover i { color: var(--bg-main); }
+
+/* project cards use h3 now (one h1 per page, no skipped heading levels) */
+.pj-body h3 { font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; line-height: 1.25; }
+
+/* Home page footer: more icons, so let them wrap on small screens */
+.foot .soc { flex-wrap: wrap; justify-content: flex-end; row-gap: 0.6rem; max-width: min(640px, 100%); }
+@media (max-width: 640px) { .foot > span { display: none; } .foot { justify-content: center; } .foot .soc { justify-content: center; } }
+
+/* Friday pages (dark): nav cluster, mobile menu row and footer row */
+.nav-soc, .foot-soc, .mob-soc {
+    --ic-fg: var(--text-muted, rgba(255, 255, 255, 0.62)); --ic-line: var(--card-border, rgba(255, 255, 255, 0.2)); --ic-hover: var(--accent, #fff);
+}
+.nav-soc { display: inline-flex; align-items: center; gap: 0.3rem; margin-left: 0.4rem; }
+.nav-soc .soc-ic { width: 26px; height: 26px; font-size: 0.7rem; }
+.foot-soc, .mob-soc { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; }
+.nav-soc-item { display: flex; align-items: center; list-style: none; }
+.mob-soc-item { display: none; list-style: none; }
+@media (max-width: 1279px) { .nav-soc-item { display: none; } .mob-soc-item { display: block; padding-top: 0.6rem; } }
+
+/* Friday nav: icon cluster only where the nav has room; mobile menus get a row instead */
+.nav-soc-item { display: none; }
+@media (min-width: 1100px) { .nav-soc-item { display: flex; align-items: center; } }
+.mob-soc-item { display: none; }
+.nav-links.open .mob-soc-item { display: block; }
+.mob-nav .foot-soc { justify-content: flex-start; padding-top: 0.8rem; }
+.foot-soc { margin-top: 0.9rem; }
+
+/* Home: the "also made Friday" line, and About: link to the full projects list */
+.also { margin-top: 1rem; font: 400 0.85rem var(--font-body); color: var(--text-muted); }
+.also a { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+.see-all { text-align: center; padding: 0 1rem 2rem; }
+.see-all a { color: var(--accent); text-decoration: none; font: 500 0.82rem var(--font-mono); letter-spacing: 0.04em; }
+.see-all a:hover { text-decoration: underline; }
+.notfound { padding-top: 4rem; }
+
+/* icons inside round social buttons follow the button's colour (old global icon colours must not leak in) */
+.soc-ic i { color: inherit; font-size: inherit; }
+
+/* Friday download page footer: more links and a social row, so allow wrapping */
+footer .footer-links { flex-wrap: wrap; row-gap: 0.5rem; }
+footer .footer-copy { max-width: 100%; text-wrap: balance; }
+footer .foot-soc { width: 100%; }
+@media (min-width: 769px) { footer:has(.footer-links) { flex-wrap: wrap; row-gap: 0.4rem; } }
+
+/* social icons inside the mobile menu drawer */
+.nav-mobile-links .side-soc { justify-content: flex-start; padding: 0.6rem 1.1rem 1rem; margin: 0; }
