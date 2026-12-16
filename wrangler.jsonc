@@ -1,7 +1,7 @@
 {
   // israelcodes.com: static site served by Cloudflare Workers Static Assets
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "israelcodes",
+  "name": "israel-codes",
   "compatibility_date": "2026-12-13",
   "observability": { "enabled": true },
   "assets": {
