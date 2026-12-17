@@ -121,13 +121,13 @@ const businessNode = (withOffers) => ({
 });
 const crumbNode = (pg) => pg.breadcrumb && ({ '@type': 'BreadcrumbList', '@id': pageUrl(pg.path) + '#breadcrumb', itemListElement: pg.breadcrumb.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: pageUrl(p) })) });
 const converterNode = () => ({
-  '@type': 'SoftwareApplication', '@id': `${D}/friday#converter`, name: cfg.converter.name, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Windows',
-  url: `${D}/friday#converter`, description: cfg.converter.description, author: { '@id': personId }, publisher: { '@id': personId },
+  '@type': 'SoftwareApplication', '@id': `${D}/download#converter`, name: cfg.converter.name, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Windows',
+  url: `${D}/download#converter`, description: cfg.converter.description, author: { '@id': personId }, publisher: { '@id': personId },
   ...(DL.converter ? { downloadUrl: DL.converter } : {})
 });
 const softwareNode = (extra = {}) => ({
-  '@type': 'SoftwareApplication', '@id': `${D}/friday#software`, name: 'Friday', applicationCategory: 'UtilitiesApplication', operatingSystem: 'Windows 10, Windows 11',
-  softwareVersion: cfg.friday.version, downloadUrl: DL.installer, url: `${D}/friday`, screenshot: abs(cfg.friday.screenshot),
+  '@type': 'SoftwareApplication', '@id': `${D}/download#software`, name: 'Friday', applicationCategory: 'UtilitiesApplication', operatingSystem: 'Windows 10, Windows 11',
+  softwareVersion: cfg.friday.version, downloadUrl: DL.installer, url: `${D}/download`, screenshot: abs(cfg.friday.screenshot),
   description: 'A free, local, JARVIS-style voice assistant for Windows that opens apps and controls your PC by voice, with no cloud and no subscription.',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, author: { '@id': personId }, publisher: { '@id': personId }, ...extra
 });
@@ -151,8 +151,8 @@ function jsonLd(pg) {
     graph.push({ '@type': 'Blog', '@id': url + '#blog', url, name: 'Israel Codes Tech News', description: pg.description, inLanguage: 'en', publisher: { '@id': personId }, author: { '@id': personId },
       blogPost: posts.map((b) => ({ '@type': 'BlogPosting', headline: b.headline, description: b.excerpt, datePublished: b.date, url: `${url}#${b.id}`, author: { '@id': personId }, publisher: { '@id': personId }, image: abs(pg.ogImage), mainEntityOfPage: `${url}#${b.id}` })) });
     graph.push({ '@type': 'WebPage', ...base });
-  } else if (has('software')) { graph.push({ '@type': 'WebPage', ...base, mainEntity: { '@id': `${D}/friday#software` } }); graph.push(softwareNode(), converterNode()); }
-  else if (has('techarticle')) graph.push({ '@type': 'TechArticle', ...base, headline: 'Friday user guide and privacy policy', about: { '@id': `${D}/friday#software` }, author: { '@id': personId }, publisher: { '@id': personId }, datePublished: '2026-07-03', image: abs(pg.ogImage) }, softwareNode());
+  } else if (has('software')) { graph.push({ '@type': 'WebPage', ...base, mainEntity: { '@id': `${D}/download#software` } }); graph.push(softwareNode(), converterNode()); }
+  else if (has('techarticle')) graph.push({ '@type': 'TechArticle', ...base, headline: 'Friday user guide and privacy policy', about: { '@id': `${D}/download#software` }, author: { '@id': personId }, publisher: { '@id': personId }, datePublished: '2026-07-03', image: abs(pg.ogImage) }, softwareNode());
   else if (has('project')) graph.push({ '@type': 'WebPage', ...base, mainEntity: pg.projectNode });
   else graph.push({ '@type': 'WebPage', ...base });
   graph.push(personNode(), websiteNode());

@@ -10,10 +10,10 @@ const TARGET = 'https://israelcodes.com';
 
 // old path (lower-case) -> new path
 const FRIDAY_PATHS = {
-  '/': '/friday',
-  '/index.html': '/friday',
-  '/download.html': '/friday',
-  '/download': '/friday',
+  '/': '/download',
+  '/index.html': '/download',
+  '/download.html': '/download',
+  '/download': '/download',
   '/how-to-use.html': '/friday/guide',
   '/how-to-use': '/friday/guide',
   '/privacy.html': '/friday/guide#privacy',
@@ -44,7 +44,7 @@ export default {
       dest = (PORTFOLIO_PATHS[path] ?? '/') + url.search;
     } else {                                           // fridaycore.win and www.fridaycore.win
       const mapped = FRIDAY_PATHS[path];
-      dest = mapped ? withSearch(mapped, url.search) : '/friday' + url.search;
+      dest = mapped ? withSearch(mapped, url.search) : '/download' + url.search;
     }
     return Response.redirect(TARGET + dest, 301);
   }

@@ -7,11 +7,14 @@
     const coarse = matchMedia('(pointer: coarse)').matches;
 
     /* ---------- footer contact icons ---------- */
-    const wa = `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent('Hi Israel, I found your website.')}`;
-    document.querySelectorAll('[data-contact]').forEach((a) => {
-        const k = a.dataset.contact;
-        a.href = k === 'call' ? `tel:${CONTACT.phone}` : k === 'whatsapp' ? wa : `mailto:${CONTACT.email}`;
-    });
+    // Js/contact.js is generated; if it fails to load the rest of the page (particles, menu) must still run.
+    if (typeof CONTACT !== "undefined") {
+        const wa = `https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent('Hi Israel, I found your website.')}`;
+        document.querySelectorAll('[data-contact]').forEach((a) => {
+            const k = a.dataset.contact;
+            a.href = k === 'call' ? `tel:${CONTACT.phone}` : k === 'whatsapp' ? wa : `mailto:${CONTACT.email}`;
+        });
+    }
 
     /* ---------- theme toggle: handled by Js/theme.js ---------- */
 

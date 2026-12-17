@@ -39,7 +39,7 @@
   "socials": [
     { "id": "github",    "label": "GitHub",    "url": "https://github.com/l5r431",                      "sameAs": true },
     { "id": "x",         "label": "X",         "url": "https://x.com/l5r431",                           "sameAs": true },
-    { "id": "linkedin",  "label": "LinkedIn",  "url": "linkedin/in/tumwebaze-israel",                   "sameAs": true },
+    { "id": "linkedin",  "label": "LinkedIn",  "url": "https://www.linkedin.com/in/tumwebaze-israel",               "sameAs": true },
     { "id": "tiktok",    "label": "TikTok",    "url": "https://www.tiktok.com/@l5r431",                 "sameAs": true },
     { "id": "whatsapp",  "label": "WhatsApp",  "url": "https://wa.me/256747006987",                     "sameAs": false },
     { "id": "bluesky",   "label": "Bluesky",   "url": "https://bsky.app/profile/l5r431.bsky.social",    "sameAs": true },
@@ -55,7 +55,7 @@
       { "key": "home",     "label": "Home",         "href": "/",             "icon": "fa-solid fa-house" },
       { "key": "about",    "label": "About Me",     "href": "/about",        "icon": "fa-regular fa-user" },
       { "key": "projects", "label": "Projects",     "href": "/projects",     "icon": "fa-solid fa-diagram-project" },
-      { "key": "friday",   "label": "Get Friday",   "href": "/friday",       "icon": "fa-solid fa-download" },
+      { "key": "friday",   "label": "Get Friday",   "href": "/download",       "icon": "fa-solid fa-download" },
       { "key": "guide",    "label": "Friday Guide", "href": "/friday/guide", "icon": "fa-solid fa-book-open" },
       { "key": "blog",     "label": "Blog",         "href": "/blog",         "icon": "fa-solid fa-newspaper" }
     ],
@@ -81,8 +81,8 @@
     "home": {
       "path": "/",
       "title": "Israel Codes | Tumwebaze Israel, Software Developer in Kampala",
-      "description": "Tumwebaze Israel, software developer in Kampala. Landing pages, business sites and React apps priced in UGX, plus Friday, a free offline Windows voice assistant.",
-      "keywords": "Tumwebaze Israel, Israel Codes, l5r431, software developer Kampala, web developer Uganda, website design Uganda, React developer, Tailwind CSS, website pricing UGX, Friday voice assistant",
+      "description": "Tumwebaze Israel, software developer in Kampala. Desktop applications, AI, websites and React apps priced in UGX, plus Friday, a free offline AI voice assistant for Windows.",
+      "keywords": "Tumwebaze Israel, Israel Codes, l5r431, software developer Kampala, desktop application developer, AI developer Uganda, web developer Uganda, website design Uganda, React developer, Tailwind CSS, website pricing UGX, Friday voice assistant",
       "ogType": "website",
       "ogImage": "/images/og-preview.png",
       "ogImageAlt": "Israel Codes: websites that are fast, by Tumwebaze Israel",
@@ -94,8 +94,8 @@
     "about": {
       "path": "/about",
       "title": "Tumwebaze Israel | Software Developer in Kampala, Services & Pricing",
-      "description": "Software developer in Kampala, Uganda. Landing pages, business sites and React apps built with HTML, CSS, JavaScript and Tailwind. Services and pricing in UGX.",
-      "keywords": "Tumwebaze Israel, l5r431, Israel Codes, software developer Kampala, web developer Uganda, website pricing UGX, React developer Uganda, Tailwind CSS, self-taught developer, Friday voice assistant, Kampala developer",
+      "description": "Software developer in Kampala, Uganda. Desktop applications, AI, landing pages, business sites and React apps built with HTML, CSS, JavaScript, Python and Tailwind. Services and pricing in UGX.",
+      "keywords": "Tumwebaze Israel, l5r431, Israel Codes, software developer Kampala, desktop application developer, AI developer Uganda, web developer Uganda, website pricing UGX, React developer Uganda, Tailwind CSS, self-taught developer, Friday voice assistant, Kampala developer",
       "ogType": "profile",
       "ogImage": "/images/og-preview.png",
       "ogImageAlt": "Tumwebaze Israel, software developer in Kampala",
@@ -109,7 +109,7 @@
       "path": "/projects",
       "title": "Projects by Tumwebaze Israel | Websites, Apps and Friday",
       "description": "Selected work by Tumwebaze Israel: the Friday voice assistant, school and photography websites, and the pages behind this portfolio.",
-      "keywords": "Tumwebaze Israel projects, Israel Codes portfolio, Friday voice assistant, school website Uganda, photography website, software developer Kampala",
+      "keywords": "Tumwebaze Israel projects, Israel Codes portfolio, Friday voice assistant, school website Uganda, photography website, software developer Kampala, desktop application developer, AI developer Uganda",
       "ogType": "website",
       "ogImage": "/images/og-preview.png",
       "ogImageAlt": "Projects by Tumwebaze Israel",
@@ -122,7 +122,7 @@
     "blog": {
       "path": "/blog",
       "title": "Tech News | Israel Codes",
-      "description": "Short tech news posts from Israel Codes, by Tumwebaze Israel, a software developer in Kampala, Uganda.",
+      "description": "Short tech news posts from Israel Codes, by Tumwebaze Israel, a software developer in Kampala, Uganda who builds desktop applications, AI tools and websites.",
       "keywords": "tech news, Israel Codes blog, Tumwebaze Israel, Kampala developer blog",
       "ogType": "website",
       "ogImage": "/images/og-preview.png",
@@ -134,7 +134,7 @@
       "priority": "0.6"
     },
     "friday": {
-      "path": "/friday",
+      "path": "/download",
       "title": "Download Friday, a Free Offline Voice Assistant for Windows",
       "description": "Download Friday, a free local voice assistant for Windows, plus the standalone Friday Converter for files, audio and video. No cloud, no subscription.",
       "keywords": "download Friday, Friday Converter, file converter, audio video converter, Friday voice assistant, offline voice assistant, JARVIS assistant Windows, voice control PC, open apps by voice, local AI assistant, Tumwebaze Israel, l5r431",
@@ -144,7 +144,7 @@
       "themeColor": "#0f0e0c",
       "icons": "friday",
       "schema": ["software", "person", "website"],
-      "breadcrumb": [["Home", "/"], ["Friday", "/friday"]],
+      "breadcrumb": [["Home", "/"], ["Friday", "/download"]],
       "changefreq": "monthly",
       "priority": "0.9"
     },
@@ -159,7 +159,7 @@
       "themeColor": "#000000",
       "icons": "friday",
       "schema": ["techarticle", "person", "website"],
-      "breadcrumb": [["Home", "/"], ["Friday", "/friday"], ["User guide and privacy", "/friday/guide"]],
+      "breadcrumb": [["Home", "/"], ["Friday", "/download"], ["User guide and privacy", "/friday/guide"]],
       "changefreq": "monthly",
       "priority": "0.7"
     }
