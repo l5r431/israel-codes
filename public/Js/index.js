@@ -13,13 +13,7 @@
         a.href = k === 'call' ? `tel:${CONTACT.phone}` : k === 'whatsapp' ? wa : `mailto:${CONTACT.email}`;
     });
 
-    /* ---------- theme toggle ----------
-       Uses the same storage rules as the about page's script.js so both pages stay in sync:
-       the word saved is the OPPOSITE of the mode (dark mode saves 'light'). */
-    document.getElementById('theme').addEventListener('click', () => {
-        const dark = body.classList.toggle('dark-mode');
-        try { localStorage.setItem('theme', dark ? 'light' : 'dark'); } catch (e) {}
-    });
+    /* ---------- theme toggle: handled by Js/theme.js ---------- */
 
     /* ---------- download dropdown ----------
        Opens on click or tap (and on hover with a mouse, see index.css). Esc or a click elsewhere closes it. */

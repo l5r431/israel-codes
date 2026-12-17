@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Israel Codes | Tumwebaze Israel, Software Developer in Kampala</title>
-    <meta name="description" content="Tumwebaze Israel, software developer in Kampala. Landing pages, business sites and React apps priced in UGX, plus Friday, a free offline Windows voice assistant.">
-    <meta name="keywords" content="Tumwebaze Israel, Israel Codes, l5r431, software developer Kampala, web developer Uganda, website design Uganda, React developer, Tailwind CSS, website pricing UGX, Friday voice assistant">
+    <meta name="description" content="Tumwebaze Israel, software developer in Kampala. Desktop applications, AI, websites and React apps priced in UGX, plus Friday, a free offline AI voice assistant for Windows.">
+    <meta name="keywords" content="Tumwebaze Israel, Israel Codes, l5r431, software developer Kampala, desktop application developer, AI developer Uganda, web developer Uganda, website design Uganda, React developer, Tailwind CSS, website pricing UGX, Friday voice assistant">
     <meta name="author" content="Tumwebaze Israel">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://israelcodes.com/">
@@ -22,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Israel Codes">
     <meta property="og:title" content="Israel Codes | Tumwebaze Israel, Software Developer in Kampala">
-    <meta property="og:description" content="Tumwebaze Israel, software developer in Kampala. Landing pages, business sites and React apps priced in UGX, plus Friday, a free offline Windows voice assistant.">
+    <meta property="og:description" content="Tumwebaze Israel, software developer in Kampala. Desktop applications, AI, websites and React apps priced in UGX, plus Friday, a free offline AI voice assistant for Windows.">
     <meta property="og:url" content="https://israelcodes.com/">
     <meta property="og:image" content="https://israelcodes.com/images/og-preview.png">
     <meta property="og:image:width" content="1200">
@@ -33,13 +33,14 @@
     <meta name="twitter:site" content="@l5r431">
     <meta name="twitter:creator" content="@l5r431">
     <meta name="twitter:title" content="Israel Codes | Tumwebaze Israel, Software Developer in Kampala">
-    <meta name="twitter:description" content="Tumwebaze Israel, Software developer in Kampala. Landing pages, business sites and React apps priced in UGX, plus Friday, a free offline Windows voice assistant.">
+    <meta name="twitter:description" content="Tumwebaze Israel, Software developer in Kampala. Desktop applications, AI, websites and React apps priced in UGX, plus Friday, a free offline AI voice assistant for Windows.">
     <meta name="twitter:image" content="https://israelcodes.com/images/og-preview.png">
     <meta name="twitter:image:alt" content="Israel Codes: websites that are fast, by Tumwebaze Israel">
-    <meta name="theme-color" content="#0f0e0c">
+    <meta name="theme-color" content="#f5f2eb" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0f0e0c" media="(prefers-color-scheme: dark)">
     <meta name="color-scheme" content="dark light">
     <link rel="icon" href="images/favicon.ico" sizes="48x48">
-    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="images/favicon.svg" sizes="any" type="image/svg+xml">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
     <script type="application/ld+json">
@@ -51,7 +52,7 @@
       "@id": "https://israelcodes.com/#webpage",
       "url": "https://israelcodes.com/",
       "name": "Israel Codes | Tumwebaze Israel, Software Developer in Kampala",
-      "description": "Tumwebaze Israel, Software developer in Kampala. Landing pages, business sites and React apps priced in UGX, plus Friday, a free offline Windows voice assistant.",
+      "description": "Tumwebaze Israel, Software developer in Kampala. Desktop applications, AI, websites and React apps priced in UGX, plus Friday, a free offline AI voice assistant for Windows.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://israelcodes.com/#website"
@@ -60,7 +61,7 @@
         "@type": "ImageObject",
         "url": "https://israelcodes.com/images/og-preview.png"
       },
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-17"
     },
     {
       "@type": "Person",
@@ -84,8 +85,8 @@
         "caption": "Tumwebaze Israel"
       },
       "jobTitle": "Software Developer",
-      "description": "Tumwebaze Israel is a software developer in Kampala, Uganda. He builds landing pages, business websites and React apps with HTML, CSS, JavaScript and Tailwind, and created Friday, a free offline voice assistant for Windows.",
-      "email": "contact@fridaycore.win",
+      "description": "Tumwebaze Israel is a software developer in Kampala, Uganda. He builds desktop applications, AI tools, landing pages, business websites and React apps with HTML, CSS, JavaScript, Tailwind and Python, and created Friday, a free offline AI voice assistant for Windows.",
+      "email": "contact@israelcodes.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Kampala",
@@ -101,7 +102,9 @@
         "Python",
         "Web design",
         "Search engine optimisation",
-        "Voice assistants"
+        "Voice assistants",
+        "Desktop applications",
+        "Artificial intelligence"
       ],
       "sameAs": [
         "https://github.com/l5r431",
@@ -178,16 +181,7 @@
     <script src="Js/index.js" defer></script>
 </head>
 <body>
-    <!-- theme before first paint (same storage rules as the about page) -->
-    <script>
-        (function () {
-            try {
-                var s = localStorage.getItem('theme'), d = matchMedia('(prefers-color-scheme: dark)').matches;
-                if (s === 'light') document.body.classList.add('dark-mode');
-                else if (s !== 'dark' && !d) document.body.classList.add('dark-mode');
-            } catch (e) {}
-        })();
-    </script>
+    <script src="Js/theme.js"></script>
 
     <!-- layer order: big faint words and hero text sit BEHIND the particle canvas -->
     <div class="bgword" aria-hidden="true"><span>ISRAEL</span><span>CODES</span></div>
@@ -195,7 +189,7 @@
     <main class="hero">
         <p class="eyebrow">Available for projects</p>
         <h1 class="title">Websites that are<br><span class="rot" id="rot">fast</span><span class="stop">.</span></h1>
-        <p class="lead">I'm Tumwebaze Israel, a Software developer in Kampala. I build Desktop Applications, Websites, landing pages, business sites and React apps with HTML, CSS, React, JavaScript and Tailwind.</p>
+        <p class="lead">I'm Tumwebaze Israel, a Software developer in Kampala. I build Desktop Applications, AI tools, Websites, landing pages, business sites and React apps with HTML, CSS, React, JavaScript, Python and Tailwind.</p>
         <div class="cta-row">
             <a class="btn" href="about.html#services">See my services <i class="fa-solid fa-arrow-right"></i></a>
             <a class="btn ghost" href="about.html#pricing">View pricing</a>
@@ -208,7 +202,7 @@
     <canvas id="net" aria-hidden="true"></canvas>
 
     <header class="fnav">
-        <a class="brand" href="index.html"><img class="brand-mark" src="images/logo-mark.svg" alt="" width="30" height="30">Israel<span>Codes</span></a>
+        <a class="brand" href="index.html"><img class="brand-mark" src="images/favicon-light.svg" data-light-src="images/favicon-light.svg" data-dark-src="images/favicon-dark.svg" alt="" width="30" height="30"><b class="bt">Israel<span>Codes</span></b></a>
         <nav class="links" id="links" aria-label="Main">
             <a href="about.html">About Me</a>
             <a href="projects.html">Projects</a>
@@ -221,6 +215,7 @@
                     <div class="dd-panel">
                         <a href="download.html"><i class="fa-solid fa-microphone-lines" aria-hidden="true"></i><span><b>Friday</b><small>Voice assistant for Windows</small></span></a>
                         <a href="download.html#converter"><i class="fa-solid fa-right-left" aria-hidden="true"></i><span><b>Converter</b><small>Documents, images, audio, video</small></span></a>
+                        <a href="friday/guide.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span><b>Friday Guide</b><small>Setup, commands and privacy</small></span></a>
                     </div>
                 </div>
             </div>

@@ -191,6 +191,7 @@ body::before {
 
 .brand { display: inline-flex; align-items: center; gap: 0.55rem; }
 .brand-mark { display: block; width: 30px; height: 30px; border-radius: 8px; }
+.brand .bt { font-weight: inherit; }
 .soc .sep { width: 1px; height: 1.1rem; background: var(--card-border); align-self: center; }
 .soc a[data-contact="whatsapp"]:hover { color: #25d366; }
 @media (max-width: 480px) { .soc { gap: 0.8rem; font-size: 1rem; } }

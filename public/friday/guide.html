@@ -36,9 +36,11 @@
     <meta name="twitter:description" content="How to install and use Friday: every voice command, API key setup, troubleshooting and the full privacy policy explaining what stays on your PC.">
     <meta name="twitter:image" content="https://israelcodes.com/images/friday-og.png">
     <meta name="twitter:image:alt" content="Friday user guide and privacy policy">
-    <meta name="theme-color" content="#000000">
+    <meta name="theme-color" content="#f5f2eb" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0f0e0c" media="(prefers-color-scheme: dark)">
     <meta name="color-scheme" content="dark light">
-    <link rel="icon" type="image/x-icon" href="../images/Friday.ico">
+    <link rel="icon" href="../images/favicon.ico" sizes="48x48">
+    <link rel="icon" href="../images/favicon.svg" sizes="any" type="image/svg+xml">
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
     <script type="application/ld+json">
@@ -59,7 +61,7 @@
         "@type": "ImageObject",
         "url": "https://israelcodes.com/images/friday-og.png"
       },
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-17",
       "breadcrumb": {
         "@id": "https://israelcodes.com/friday/guide#breadcrumb"
       },
@@ -83,7 +85,7 @@
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Windows 10, Windows 11",
       "softwareVersion": "1.0.4",
-      "downloadUrl": "https://downloads.fridaycore.win/Friday-Setup-1.0.4.exe",
+      "downloadUrl": "https://downloads.israelcodes.com/Friday-Setup-1.0.4.exe",
       "url": "https://israelcodes.com/friday",
       "screenshot": "https://israelcodes.com/images/projects/gui.png",
       "description": "A free, local, JARVIS-style voice assistant for Windows that opens apps and controls your PC by voice, with no cloud and no subscription.",
@@ -121,8 +123,8 @@
         "caption": "Tumwebaze Israel"
       },
       "jobTitle": "Software Developer",
-      "description": "Tumwebaze Israel is a software developer in Kampala, Uganda. He builds landing pages, business websites and React apps with HTML, CSS, JavaScript and Tailwind, and created Friday, a free offline voice assistant for Windows.",
-      "email": "contact@fridaycore.win",
+      "description": "Tumwebaze Israel is a software developer in Kampala, Uganda. He builds desktop applications, AI tools, landing pages, business websites and React apps with HTML, CSS, JavaScript, Tailwind and Python, and created Friday, a free offline AI voice assistant for Windows.",
+      "email": "contact@israelcodes.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Kampala",
@@ -138,7 +140,9 @@
         "Python",
         "Web design",
         "Search engine optimisation",
-        "Voice assistants"
+        "Voice assistants",
+        "Desktop applications",
+        "Artificial intelligence"
       ],
       "sameAs": [
         "https://github.com/l5r431",
@@ -197,39 +201,32 @@
     <!--@/head-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Literata:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;1,9..40,300&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/fa/css/all.min.css">
     <link rel="stylesheet" href="../css/friday-guide.css">
     <link rel="stylesheet" href="../css/site.css">
 </head>
 <body>
+    <script src="../Js/theme.js"></script>
 
-<nav>
-  <a href="../download.html" class="logo">
-    <div class="logo-pulse"></div>
-    Fri<em>day</em>
-  </a>
-  <ul class="nav-links">
-    <li><a href="../index.html">Home</a></li>
-    <li><a href="../about.html">About</a></li>
-    <li><a href="#requirements">Guide</a></li>
-    <li><a href="#privacy">Privacy</a></li>
-    <li><a href="../download.html" class="nav-btn">Download</a></li>
-    <li class="nav-soc-item"><!--@socials:mini--><span class="nav-soc" role="group" aria-label="Social links"><a class="soc-ic" href="https://github.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a class="soc-ic" href="https://x.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.tiktok.com/@l5r431" target="_blank" rel="me noopener noreferrer" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a><a class="soc-ic" href="https://wa.me/256747006987" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a class="soc-ic" href="https://bsky.app/profile/l5r431.bsky.social" target="_blank" rel="me noopener noreferrer" aria-label="Bluesky" title="Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a><a class="soc-ic" href="https://t.me/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.instagram.com/l5r431/" target="_blank" rel="me noopener noreferrer" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a class="soc-ic" href="https://discord.gg/qquDxswer" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a><a class="soc-ic" href="https://dribbble.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Dribbble" title="Dribbble"><i class="fa-brands fa-dribbble" aria-hidden="true"></i></a></span><!--@/socials--></li>
-  </ul>
-  <button class="burger" id="burger" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<div class="mob-nav" id="mobNav">
-  <a href="../index.html">Home</a>
-  <a href="../about.html">About</a>
-  <a href="#requirements">Guide</a>
-  <a href="#privacy">Privacy</a>
-  <a href="../download.html">Download</a>
-  <!--@socials:row--><div class="foot-soc" role="group" aria-label="Social links"><a class="soc-ic" href="https://github.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a class="soc-ic" href="https://x.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.tiktok.com/@l5r431" target="_blank" rel="me noopener noreferrer" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a><a class="soc-ic" href="https://wa.me/256747006987" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a class="soc-ic" href="https://bsky.app/profile/l5r431.bsky.social" target="_blank" rel="me noopener noreferrer" aria-label="Bluesky" title="Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a><a class="soc-ic" href="https://t.me/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.instagram.com/l5r431/" target="_blank" rel="me noopener noreferrer" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a class="soc-ic" href="https://discord.gg/qquDxswer" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a><a class="soc-ic" href="https://dribbble.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Dribbble" title="Dribbble"><i class="fa-brands fa-dribbble" aria-hidden="true"></i></a><a class="soc-ic" href="mailto:contact@fridaycore.win" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></div><!--@/socials-->
-</div>
+<header class="gnav">
+  <a class="gbrand" href="../index.html"><img src="../images/favicon-light.svg" data-light-src="../images/favicon-light.svg" data-dark-src="../images/favicon-dark.svg" alt="" width="30" height="30"><b class="bt">Israel<span>Codes</span></b></a>
+  <nav class="glinks" id="glinks" aria-label="Main">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../projects.html">Projects</a>
+    <a href="../blog.html">Blog</a>
+    <a href="#requirements" class="current">Guide</a>
+    <a href="#privacy">Privacy</a>
+    <a href="../download.html">Friday</a>
+    <a href="../download.html#converter">Converter</a>
+  </nav>
+  <div class="gactions">
+    <button class="theme" id="theme" type="button" aria-label="Toggle light and dark mode"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+    <a class="gcta" href="../download.html">Download</a>
+    <button class="gburger" id="gburger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
 
 <!-- HERO -->
 <div class="hero-band" id="top">
@@ -1486,14 +1483,14 @@
             <tr>
               <td>Update check (once a day)</td>
               <td>Asks whether a newer Friday version exists</td>
-              <td>Request to <code>downloads.fridaycore.win</code> or GitHub Releases; the last-check time is kept in <code>%AppData%\Friday\config.json</code></td>
+              <td>Request to <code>downloads.israelcodes.com</code> or GitHub Releases; the last-check time is kept in <code>%AppData%\Friday\config.json</code></td>
               <td>Only the date of the last check</td>
               <td><span class="badge badge-net">ONCE A DAY</span></td>
             </tr>
             <tr>
               <td>Installer data downloads</td>
               <td>Online install and updates fetch the Voice and Models packs</td>
-              <td>Downloaded from <code>downloads.fridaycore.win</code> into your Friday folder</td>
+              <td>Downloaded from <code>downloads.israelcodes.com</code> into your Friday folder</td>
               <td>Until you uninstall</td>
               <td><span class="badge badge-once">ONLY IF YOU CHOOSE ONLINE / UPDATE</span></td>
             </tr>
@@ -1661,7 +1658,7 @@
       <div class="req-grid">
         <div class="req-card">
           <h4>Update checks &amp; downloads</h4>
-          <p>Once a day a small updater asks <code>downloads.fridaycore.win</code> (and GitHub Releases as a backup) if a newer version exists. It sends no personal data and asks you Yes or No before installing. The Installer downloads the Voice and Models packs from the same place if you choose the online install.</p>
+          <p>Once a day a small updater asks <code>downloads.israelcodes.com</code> (and GitHub Releases as a backup) if a newer version exists. It sends no personal data and asks you Yes or No before installing. The Installer downloads the Voice and Models packs from the same place if you choose the online install.</p>
         </div>
         <div class="req-card">
           <h4>External AI's</h4>
@@ -1777,7 +1774,7 @@
           <p>If you have any questions about how Friday handles your data, want to report a privacy concern, send a crash report or would like clarification on any point in this document, reach out directly. We respond to all privacy-related queries within 72 hours.</p>
           <p class="tg-link">See the <a href="../about.html" target="_blank" rel="noopener">About Me</a> page for more ways to talk to me</p>
         </div>
-        <a href="mailto:contact@fridaycore.win" class="dl-btn">Contact Us</a>
+        <a href="mailto:contact@israelcodes.com" class="dl-btn">Contact Us</a>
       </div>
 
       <div class="stat-grid">
@@ -1801,15 +1798,19 @@
 </div>
 
 <footer>
-  <div class="footer-logo">Fri<span>day</span></div>
+  <div class="footer-logo">Israel<span>Codes</span></div>
   <div class="foot-links">
     <a href="../index.html">Home</a>
     <a href="../about.html">About Me</a>
-    <a href="../download.html">Download</a>
+    <a href="../projects.html">Projects</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../download.html">Download Friday</a>
+    <a href="../download.html#converter">Converter</a>
+    <a href="#top">Guide</a>
     <a href="#privacy">Privacy</a>
   </div>
-  <!--@socials:row--><div class="foot-soc" role="group" aria-label="Social links"><a class="soc-ic" href="https://github.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a class="soc-ic" href="https://x.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.tiktok.com/@l5r431" target="_blank" rel="me noopener noreferrer" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a><a class="soc-ic" href="https://wa.me/256747006987" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a class="soc-ic" href="https://bsky.app/profile/l5r431.bsky.social" target="_blank" rel="me noopener noreferrer" aria-label="Bluesky" title="Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a><a class="soc-ic" href="https://t.me/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.instagram.com/l5r431/" target="_blank" rel="me noopener noreferrer" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a class="soc-ic" href="https://discord.gg/qquDxswer" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a><a class="soc-ic" href="https://dribbble.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Dribbble" title="Dribbble"><i class="fa-brands fa-dribbble" aria-hidden="true"></i></a><a class="soc-ic" href="mailto:contact@fridaycore.win" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></div><!--@/socials-->
-  <small>Windows Voice Assistant · Offline Speech &amp; Voice · © 2026 Friday · Built by Tumwebaze Israel (l5r431)</small>
+  <!--@socials:row--><div class="foot-soc" role="group" aria-label="Social links"><a class="soc-ic" href="https://github.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a class="soc-ic" href="https://x.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.tiktok.com/@l5r431" target="_blank" rel="me noopener noreferrer" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a><a class="soc-ic" href="https://wa.me/256747006987" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a class="soc-ic" href="https://bsky.app/profile/l5r431.bsky.social" target="_blank" rel="me noopener noreferrer" aria-label="Bluesky" title="Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a><a class="soc-ic" href="https://t.me/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.instagram.com/l5r431/" target="_blank" rel="me noopener noreferrer" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a class="soc-ic" href="https://discord.gg/qquDxswer" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a><a class="soc-ic" href="https://dribbble.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Dribbble" title="Dribbble"><i class="fa-brands fa-dribbble" aria-hidden="true"></i></a><a class="soc-ic" href="mailto:contact@israelcodes.com" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></div><!--@/socials-->
+  <small>Friday, a Windows voice assistant · Offline speech &amp; voice · © 2026 Tumwebaze Israel · Israel Codes</small>
 </footer>
 
 <script>
@@ -2091,13 +2092,18 @@ const CMD_GROUPS = [
   resetTimer();
 })();
 
-// hamburger
-const burger = document.getElementById('burger');
-const mobNav = document.getElementById('mobNav');
-burger.addEventListener('click', () => mobNav.classList.toggle('open'));
+// menu (mobile)
+const gburger = document.getElementById('gburger');
+const glinks = document.getElementById('glinks');
+function setMenu(open) {
+  glinks.classList.toggle('open', open);
+  gburger.classList.toggle('x', open);
+  gburger.setAttribute('aria-expanded', open);
+}
+gburger.addEventListener('click', () => setMenu(!glinks.classList.contains('open')));
+glinks.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
 document.addEventListener('click', e => {
-  if (!burger.contains(e.target) && !mobNav.contains(e.target))
-    mobNav.classList.remove('open');
+  if (!gburger.contains(e.target) && !glinks.contains(e.target)) setMenu(false);
 });
 
 // TOC highlight

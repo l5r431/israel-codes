@@ -6,8 +6,8 @@
   "description": "israelcodes.com: Tumwebaze Israel's portfolio, blog and the Friday voice assistant site",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "dev": "node scripts/build.mjs && wrangler dev",
-    "deploy": "node scripts/build.mjs && wrangler deploy",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
     "deploy:redirects": "wrangler deploy --config fridaycore-redirect/wrangler.jsonc"
   },
   "devDependencies": {

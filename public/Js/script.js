@@ -1,43 +1,11 @@
 // Contact details come from Js/contact.js (generated from site.config.json).
 
 document.addEventListener('DOMContentLoaded', () => {
-    const mode = document.getElementById('toggle');
     const menuToggle = document.getElementById('menu');
     const menu = document.querySelector('.menu');
     const navbar = document.querySelector('.navbar-mobile');
 
-    const savedTheme = localStorage.getItem('theme');
-    const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    if (savedTheme === 'light') {
-        document.body.classList.add('dark-mode');
-        mode.checked = true;
-    } 
-    else if (savedTheme === 'dark') {
-        document.body.classList.remove('dark-mode');
-        mode.checked = false;
-    } 
-    else {
-        // no saved theme → use system
-        if (!systemDark) {
-            document.body.classList.add('dark-mode');
-            mode.checked = true;
-        }
-    }
-
-    // =========================
-    // TOGGLE THEME
-    // =========================
-    if (mode) {
-        mode.addEventListener('change', () => {
-            if (mode.checked) {
-                document.body.classList.add('dark-mode');
-                localStorage.setItem('theme', 'light');
-            } else {
-                document.body.classList.remove('dark-mode');
-                localStorage.setItem('theme', 'dark');
-            }
-        });
-    }
+    // Light / dark is handled by Js/theme.js (loaded first in <body>).
 
     document.addEventListener('click', (e) => {
         if (

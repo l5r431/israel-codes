@@ -39,7 +39,7 @@
   "socials": [
     { "id": "github",    "label": "GitHub",    "url": "https://github.com/l5r431",                      "sameAs": true },
     { "id": "x",         "label": "X",         "url": "https://x.com/l5r431",                           "sameAs": true },
-    { "id": "linkedin",  "label": "LinkedIn",  "url": "",                                               "sameAs": true, "note": "Paste your LinkedIn profile URL here, then run npm run build" },
+    { "id": "linkedin",  "label": "LinkedIn",  "url": "linkedin/in/tumwebaze-israel",                   "sameAs": true },
     { "id": "tiktok",    "label": "TikTok",    "url": "https://www.tiktok.com/@l5r431",                 "sameAs": true },
     { "id": "whatsapp",  "label": "WhatsApp",  "url": "https://wa.me/256747006987",                     "sameAs": false },
     { "id": "bluesky",   "label": "Bluesky",   "url": "https://bsky.app/profile/l5r431.bsky.social",    "sameAs": true },
@@ -47,7 +47,7 @@
     { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/l5r431/",              "sameAs": true },
     { "id": "discord",   "label": "Discord",   "url": "https://discord.gg/qquDxswer",                   "sameAs": false },
     { "id": "dribbble",  "label": "Dribbble",  "url": "https://dribbble.com/l5r431",                    "sameAs": true },
-    { "id": "email",     "label": "Email",     "url": "mailto:contact@fridaycore.win",                  "sameAs": false }
+    { "id": "email",     "label": "Email",     "url": "mailto:contact@israelcodes.com",                  "sameAs": false }
   ],
 
   "nav": {

@@ -36,10 +36,11 @@
     <meta name="twitter:description" content="A free, offline, JARVIS-style voice assistant that controls a Windows PC by voice.">
     <meta name="twitter:image" content="https://israelcodes.com/images/projects/gui.png">
     <meta name="twitter:image:alt" content="Friday's dashboard and settings window">
-    <meta name="theme-color" content="#0f0e0c">
+    <meta name="theme-color" content="#f5f2eb" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0f0e0c" media="(prefers-color-scheme: dark)">
     <meta name="color-scheme" content="dark light">
     <link rel="icon" href="../images/favicon.ico" sizes="48x48">
-    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../images/favicon.svg" sizes="any" type="image/svg+xml">
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
     <script type="application/ld+json">
@@ -60,7 +61,7 @@
         "@type": "ImageObject",
         "url": "https://israelcodes.com/images/projects/gui.png"
       },
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-17",
       "breadcrumb": {
         "@id": "https://israelcodes.com/projects/friday#breadcrumb"
       },
@@ -71,7 +72,7 @@
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Windows 10, Windows 11",
         "softwareVersion": "1.0.4",
-        "downloadUrl": "https://downloads.fridaycore.win/Friday-Setup-1.0.4.exe",
+        "downloadUrl": "https://downloads.israelcodes.com/Friday-Setup-1.0.4.exe",
         "url": "https://israelcodes.com/projects/friday",
         "screenshot": "https://israelcodes.com/images/projects/gui.png",
         "description": "A free, offline, JARVIS-style voice assistant that controls a Windows PC by voice.",
@@ -111,9 +112,9 @@
         "height": 800,
         "caption": "Tumwebaze Israel"
       },
-      "jobTitle": "Frontend Developer",
-      "description": "Tumwebaze Israel is a frontend developer in Kampala, Uganda. He builds landing pages, business websites and React apps with HTML, CSS, JavaScript and Tailwind, and created Friday, a free offline voice assistant for Windows.",
-      "email": "contact@fridaycore.win",
+      "jobTitle": "Software Developer",
+      "description": "Tumwebaze Israel is a software developer in Kampala, Uganda. He builds desktop applications, AI tools, landing pages, business websites and React apps with HTML, CSS, JavaScript, Tailwind and Python, and created Friday, a free offline AI voice assistant for Windows.",
+      "email": "contact@israelcodes.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Kampala",
@@ -129,7 +130,9 @@
         "Python",
         "Web design",
         "Search engine optimisation",
-        "Voice assistants"
+        "Voice assistants",
+        "Desktop applications",
+        "Artificial intelligence"
       ],
       "sameAs": [
         "https://github.com/l5r431",
@@ -198,6 +201,7 @@
     <script src="../Js/script.js" defer></script>
 </head>
 <body>
+    <script src="../Js/theme.js"></script>
     <!--
       PROJECT PAGE TEMPLATE
       Every page at /projects/<slug> is built from this one file by "npm run build".
@@ -214,6 +218,7 @@
                 <a href="../about.html" class="ink"><i class="fa-regular fa-user"></i>&nbsp;About Me</a>
                 <a href="../projects.html" class="ink active" aria-current="page"><i class="fa-solid fa-diagram-project"></i>&nbsp;Projects</a>
                 <a href="../download.html" class="ink"><i class="fa-solid fa-download"></i>&nbsp;Get Friday</a>
+                <a href="../download.html#converter" class="ink"><i class="fa-solid fa-download"></i>&nbsp;Get Converter</a>
                 <a href="../friday/guide.html" class="ink"><i class="fa-solid fa-book-open"></i>&nbsp;Friday Guide</a>
                 <a href="../blog.html" class="ink"><i class="fa-solid fa-newspaper"></i>&nbsp;Blog</a>
                 <span class="nav-label">Hire me</span>
@@ -221,7 +226,7 @@
                 <a href="../about.html#pricing" class="ink"><i class="fa-solid fa-tags"></i>&nbsp;Pricing</a>
                 <a href="../about.html#contact" class="ink"><i class="fa-solid fa-envelope"></i>&nbsp;Contact</a><!--@/nav-->
                 </nav>
-                <!--@socials:rail--><div class="side-soc" role="group" aria-label="Social links"><a class="soc-ic" href="https://github.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a class="soc-ic" href="https://x.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.tiktok.com/@l5r431" target="_blank" rel="me noopener noreferrer" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a><a class="soc-ic" href="https://wa.me/256747006987" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a class="soc-ic" href="https://bsky.app/profile/l5r431.bsky.social" target="_blank" rel="me noopener noreferrer" aria-label="Bluesky" title="Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a><a class="soc-ic" href="https://t.me/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.instagram.com/l5r431/" target="_blank" rel="me noopener noreferrer" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a class="soc-ic" href="https://discord.gg/qquDxswer" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a><a class="soc-ic" href="https://dribbble.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Dribbble" title="Dribbble"><i class="fa-brands fa-dribbble" aria-hidden="true"></i></a><a class="soc-ic" href="mailto:contact@fridaycore.win" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></div><!--@/socials-->
+                <!--@socials:rail--><div class="side-soc" role="group" aria-label="Social links"><a class="soc-ic" href="https://github.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a class="soc-ic" href="https://x.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.tiktok.com/@l5r431" target="_blank" rel="me noopener noreferrer" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a><a class="soc-ic" href="https://wa.me/256747006987" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a class="soc-ic" href="https://bsky.app/profile/l5r431.bsky.social" target="_blank" rel="me noopener noreferrer" aria-label="Bluesky" title="Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a><a class="soc-ic" href="https://t.me/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.instagram.com/l5r431/" target="_blank" rel="me noopener noreferrer" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a class="soc-ic" href="https://discord.gg/qquDxswer" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a><a class="soc-ic" href="https://dribbble.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Dribbble" title="Dribbble"><i class="fa-brands fa-dribbble" aria-hidden="true"></i></a><a class="soc-ic" href="mailto:contact@israelcodes.com" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></div><!--@/socials-->
             </div>
         </header>
 
@@ -240,6 +245,7 @@
                     <a href="../about.html" class="m-link"><span class="m-link-icon"><i class="fa-regular fa-user"></i></span>About Me<span class="m-link-arrow">›</span></a>
                     <a href="../projects.html" class="m-link"><span class="m-link-icon"><i class="fa-solid fa-diagram-project"></i></span>Projects<span class="m-link-arrow">›</span></a>
                     <a href="../download.html" class="m-link"><span class="m-link-icon"><i class="fa-solid fa-download"></i></span>Get Friday<span class="m-link-arrow">›</span></a>
+                    <a href="../download.html#converter" class="m-link"><span class="m-link-icon"><i class="fa-solid fa-download"></i></span>Get Converter<span class="m-link-arrow">›</span></a>
                     <a href="../friday/guide.html" class="m-link"><span class="m-link-icon"><i class="fa-solid fa-book-open"></i></span>Friday Guide<span class="m-link-arrow">›</span></a>
                     <a href="../blog.html" class="m-link"><span class="m-link-icon"><i class="fa-solid fa-newspaper"></i></span>Blog<span class="m-link-arrow">›</span></a>
                     <span class="m-label">Hire me</span>
@@ -247,7 +253,7 @@
                     <a href="../about.html#pricing" class="m-link"><span class="m-link-icon"><i class="fa-solid fa-tags"></i></span>Pricing<span class="m-link-arrow">›</span></a>
                     <a href="../about.html#contact" class="m-link"><span class="m-link-icon"><i class="fa-solid fa-envelope"></i></span>Contact<span class="m-link-arrow">›</span></a>
                     <span class="m-label">Find me online</span>
-                    <div class="side-soc" role="group" aria-label="Social links"><a class="soc-ic" href="https://github.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a class="soc-ic" href="https://x.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.tiktok.com/@l5r431" target="_blank" rel="me noopener noreferrer" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a><a class="soc-ic" href="https://wa.me/256747006987" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a class="soc-ic" href="https://bsky.app/profile/l5r431.bsky.social" target="_blank" rel="me noopener noreferrer" aria-label="Bluesky" title="Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a><a class="soc-ic" href="https://t.me/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.instagram.com/l5r431/" target="_blank" rel="me noopener noreferrer" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a class="soc-ic" href="https://discord.gg/qquDxswer" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a><a class="soc-ic" href="https://dribbble.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Dribbble" title="Dribbble"><i class="fa-brands fa-dribbble" aria-hidden="true"></i></a><a class="soc-ic" href="mailto:contact@fridaycore.win" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></div><!--@/nav-->
+                    <div class="side-soc" role="group" aria-label="Social links"><a class="soc-ic" href="https://github.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a class="soc-ic" href="https://x.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="X" title="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.tiktok.com/@l5r431" target="_blank" rel="me noopener noreferrer" aria-label="TikTok" title="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a><a class="soc-ic" href="https://wa.me/256747006987" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a><a class="soc-ic" href="https://bsky.app/profile/l5r431.bsky.social" target="_blank" rel="me noopener noreferrer" aria-label="Bluesky" title="Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a><a class="soc-ic" href="https://t.me/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Telegram" title="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a><a class="soc-ic" href="https://www.instagram.com/l5r431/" target="_blank" rel="me noopener noreferrer" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a class="soc-ic" href="https://discord.gg/qquDxswer" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a><a class="soc-ic" href="https://dribbble.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Dribbble" title="Dribbble"><i class="fa-brands fa-dribbble" aria-hidden="true"></i></a><a class="soc-ic" href="mailto:contact@israelcodes.com" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></div><!--@/nav-->
                     </div>
                 </div>
             </section>
@@ -326,7 +332,7 @@
                 <a data-social="Instagram" href="https://www.instagram.com/l5r431/" target="_blank" rel="me noopener noreferrer" aria-label="Instagram" title="Instagram" class="footer-link" style="--brand:#e1306c"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
                 <a data-social="Discord" href="https://discord.gg/qquDxswer" target="_blank" rel="noopener noreferrer" aria-label="Discord" title="Discord" class="footer-link" style="--brand:#5865f2"><i class="fa-brands fa-discord" aria-hidden="true"></i></a>
                 <a data-social="Dribbble" href="https://dribbble.com/l5r431" target="_blank" rel="me noopener noreferrer" aria-label="Dribbble" title="Dribbble" class="footer-link" style="--brand:#ea4c89"><i class="fa-brands fa-dribbble" aria-hidden="true"></i></a>
-                <a data-social="Email" href="mailto:contact@fridaycore.win" aria-label="Email" title="Email" class="footer-link"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a><!--@/socials-->
+                <a data-social="Email" href="mailto:contact@israelcodes.com" aria-label="Email" title="Email" class="footer-link"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a><!--@/socials-->
                     </div>
                 </div>
                 <p id="copyright">&copy; 2026 Tumwebaze Israel (l5r431) | Israel Codes</p>
