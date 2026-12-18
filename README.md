@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36401370/README.md)
 # Friday
 
 **A voice assistant for Windows that actually runs your computer.**
