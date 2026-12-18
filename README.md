@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36564428/README.md)
-
 [README.md](https://github.com/user-attachments/files/36401370/README.md)
 # Friday
 
