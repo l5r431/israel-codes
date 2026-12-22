@@ -182,7 +182,7 @@ body::before {
     body { overflow-y: auto; touch-action: pan-y; }
     .hero { padding-top: 84px; }
 }
-@media (max-width: 340px) {
+@media (max-width: 365px) {
     .stack {
         display: none;
     }
@@ -239,4 +239,9 @@ body::before {
     .dd-menu { position: static; min-width: 0; padding: 0 0 0.3rem; display: none; opacity: 1; visibility: visible; transform: none; }
     .dd.open .dd-menu { display: block; }
     .dd-panel { padding: 0 0.3rem; border: 0; box-shadow: none; background: none; }
+}
+@media (max-width: 325px) {
+    .also {
+        display: none;
+    }
 }

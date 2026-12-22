@@ -1,0 +1,100 @@
+.conv-art {
+    align-self: center;
+    max-width: 560px;
+    width: 100%;
+    padding: 0 20px;
+}
+.conv-art img {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+}
+.contact {
+    position: relative;
+    z-index: 2;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 100px 20px 60px;
+}
+.contact-head {
+    text-align: center;
+}
+.contact-head img {
+    width: clamp(300px, 30vw, 380px);
+    max-width: 100%;
+    height: auto;
+    border-radius: 24px;
+    border: 2px solid var(--accent);
+}
+.contact-head h1 {
+    font: 600 clamp(2rem, 6vw, 3rem) var(--font-display);
+    margin: 20px 0 8px;
+}
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 14px;
+    margin: 36px 0 48px;
+}
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    color: var(--text-main);
+    text-decoration: none;
+}
+.contact-card:hover,
+.contact-card:focus-visible {
+    border-color: var(--accent);
+}
+.contact-card i {
+    color: var(--brand);
+    font-size: 1.8rem;
+    width: 36px;
+    text-align: center;
+}
+.contact-card span {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+.contact-card small {
+    color: var(--text-muted);
+    overflow-wrap: anywhere;
+}
+.contact-form {
+    display: grid;
+    gap: 14px;
+    max-width: 620px;
+    margin: 0 auto;
+}
+.contact-form label {
+    display: grid;
+    gap: 6px;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    font: 1rem var(--font-body);
+    color: var(--text-main);
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+}
+.contact-form button {
+    justify-self: start;
+    cursor: pointer;
+}
+.contact-form .trap {
+    display: none;
+}
+@media (max-width: 900px) {
+    #hero {
+        flex-direction: column;
+    }
+}

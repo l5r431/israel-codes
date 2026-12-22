@@ -70,3 +70,10 @@ footer .foot-soc { width: 100%; }
 
 /* social icons inside the mobile menu drawer */
 .nav-mobile-links .side-soc { justify-content: flex-start; padding: 0.6rem 1.1rem 1rem; margin: 0; }
+
+/* extra nav link: hide the nav icons on mid-size screens so the links fit */
+@media (min-width: 1100px) and (max-width: 1399px) {
+    nav .nav-soc-item {
+        display: none;
+    }
+}
